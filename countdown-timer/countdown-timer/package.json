@@ -1,0 +1,16 @@
+{
+  "name": "countdown-timer",
+  "version": "1.0.0",
+  "description": "Compte à rebours dynamique pour emails (Klaviyo, Mailchimp, etc.)",
+  "main": "api/timer.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "canvas": "^2.11.2",
+    "gif-encoder-2": "^1.0.5"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}

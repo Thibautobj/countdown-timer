@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "functions": {
+    "api/timer.js": {
+      "memory": 1024,
+      "maxDuration": 10
+    }
+  },
+  "headers": [
+    {
+      "source": "/api/timer(.gif)?",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate, max-age=0" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/timer.gif", "destination": "/api/timer" }
+  ]
+}
